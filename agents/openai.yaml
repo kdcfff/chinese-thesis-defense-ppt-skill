@@ -1,7 +1,7 @@
 interface:
   display_name: "Chinese Thesis Defense PPT"
-  short_description: "Polish Chinese thesis defense decks"
-  default_prompt: "Use $chinese-thesis-defense-ppt to create or refine a formal Chinese undergraduate thesis defense PPT from my thesis and project evidence."
+  short_description: "Generate verified thesis defense PPTX"
+  default_prompt: "Use $chinese-thesis-defense-ppt to generate a technically grounded, editable Chinese undergraduate thesis defense PPTX from my thesis, code, screenshots, and project evidence."
 
 policy:
   allow_implicit_invocation: true
